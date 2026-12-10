@@ -1,4 +1,4 @@
-# Time-Slot-Bookong# Time Slot Booking App
+# Time-Slot-Booking# Time Slot Booking App
 
 A simple web application to book available time slots, with duplicate/overlap prevention. Built as part of the Rotaract Club of University of Moratuwa IT Team Recruitment task.
 
